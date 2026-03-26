@@ -1,0 +1,5 @@
+names:
+  0: my_object
+path: D:/segmentationLabeling/dataset
+train: images/train
+val: images/val

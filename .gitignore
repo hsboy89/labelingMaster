@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Model files
+my_seg_model/
+
+# Dataset
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Virtual env
+venv/
+.env/
